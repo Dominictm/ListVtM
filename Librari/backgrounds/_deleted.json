@@ -1,0 +1,70 @@
+[
+  {
+    "storedName": "backgrounds__cdp_i_testovyy_fakt_biografii__general",
+    "kind": "library-json",
+    "dir": "backgrounds",
+    "slug": "cdp_i_testovyy_fakt_biografii",
+    "category": "general",
+    "name": "__CDP_I_Тестовый факт биографии",
+    "display": "__CDP_I_Тестовый факт биографии",
+    "custom": true,
+    "deletedAt": "2026-10-13T17:37:28.583Z"
+  },
+  {
+    "storedName": "backgrounds__cdp_i_testovyy_fakt_biografii__general",
+    "kind": "library-json",
+    "dir": "backgrounds",
+    "slug": "cdp_i_testovyy_fakt_biografii",
+    "category": "general",
+    "name": "__CDP_I_Тестовый факт биографии",
+    "display": "__CDP_I_Тестовый факт биографии",
+    "custom": true,
+    "deletedAt": "2026-10-23T10:37:56.605Z",
+    "snapshot": {
+      "slug": "cdp_i_testovyy_fakt_biografii",
+      "name": "__CDP_I_Тестовый факт биографии",
+      "description": "Описание",
+      "system": "1: раз\n2: два",
+      "category": "general",
+      "custom": true
+    }
+  },
+  {
+    "storedName": "backgrounds__cdp_i_testovyy_fakt_biografii__general",
+    "kind": "library-json",
+    "dir": "backgrounds",
+    "slug": "cdp_i_testovyy_fakt_biografii",
+    "category": "general",
+    "name": "__CDP_I_Тестовый факт биографии",
+    "display": "__CDP_I_Тестовый факт биографии",
+    "custom": true,
+    "deletedAt": "2026-11-22T15:11:34.882Z",
+    "snapshot": {
+      "slug": "cdp_i_testovyy_fakt_biografii",
+      "name": "__CDP_I_Тестовый факт биографии",
+      "description": "Описание",
+      "system": "1: раз\n2: два",
+      "category": "general",
+      "custom": true
+    }
+  },
+  {
+    "storedName": "backgrounds__cdp_i_testovyy_fakt_biografii__general",
+    "kind": "library-json",
+    "dir": "backgrounds",
+    "slug": "cdp_i_testovyy_fakt_biografii",
+    "category": "general",
+    "name": "__CDP_I_Тестовый факт биографии",
+    "display": "__CDP_I_Тестовый факт биографии",
+    "custom": true,
+    "deletedAt": "2026-12-17T00:07:17.226Z",
+    "snapshot": {
+      "slug": "cdp_i_testovyy_fakt_biografii",
+      "name": "__CDP_I_Тестовый факт биографии",
+      "description": "Описание",
+      "system": "1: раз\n2: два",
+      "category": "general",
+      "custom": true
+    }
+  }
+]

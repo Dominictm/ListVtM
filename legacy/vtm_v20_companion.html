@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#171419">
+<title>VtM V20 — Лист персонажа</title>
+<style>
+:root{--bg:#111014;--panel:#1d1a21;--panel2:#26212a;--line:#403744;--text:#eee8e8;--muted:#b2a6b2;--red:#9e3345;--red2:#c14c5e;--gold:#c6a56b;--green:#8bb58d;--input:#151319;--shadow:0 10px 30px #0007}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#29202a 0,#111014 55%);color:var(--text);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+button,input,select,textarea{font:inherit}button{cursor:pointer;color:var(--text);background:#342b36;border:1px solid #594858;border-radius:10px;padding:10px 14px;touch-action:manipulation}button:active{transform:scale(.98)}button.primary{background:var(--red);border-color:var(--red2)}button.ghost{background:transparent}button.danger{border-color:#9b3b48;color:#ffb8bd}
+input,select,textarea{width:100%;background:var(--input);border:1px solid var(--line);border-radius:9px;color:var(--text);padding:10px;min-width:0}textarea{min-height:90px;resize:vertical}label{display:block;color:var(--muted);font-size:.86rem;margin:0 0 5px}.app{max-width:1200px;margin:auto;padding:14px 14px 90px}
+header{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 2px 18px}.brand{display:flex;align-items:center;gap:10px}.sigil{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font:24px Georgia}.brand h1{font:600 18px Georgia;margin:0;letter-spacing:.04em}.brand small{display:block;color:var(--muted);font:11px system-ui;letter-spacing:.16em;text-transform:uppercase}
+.top-actions{display:flex;gap:7px}.top-actions button{padding:8px 10px}
+.tabs{display:flex;gap:6px;overflow:auto;padding:5px 0 13px;position:sticky;top:0;z-index:5;background:#111014ed;backdrop-filter:blur(12px)}
+.tab{white-space:nowrap;border-radius:9px;padding:10px 15px;color:var(--muted);background:transparent;border-color:transparent}.tab.active{background:#39242d;border-color:#75404c;color:#fff}
+.page{display:none}.page.active{display:block}.section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:16px 0 10px}.section-head h2{font:600 21px Georgia;margin:0}.section-head p{color:var(--muted);margin:3px 0 0;font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px}.card{background:linear-gradient(145deg,#242029,#1a171e);border:1px solid var(--line);border-radius:14px;padding:13px;box-shadow:var(--shadow);min-width:0}.span-12{grid-column:span 12}.span-8{grid-column:span 8}.span-7{grid-column:span 7}.span-6{grid-column:span 6}.span-5{grid-column:span 5}.span-4{grid-column:span 4}.span-3{grid-column:span 3}
+.card h3{font:600 16px Georgia;margin:0 0 10px;color:#e9d8c0}.muted{color:var(--muted)}.small{font-size:.83rem}.field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.field-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.dots-list{display:grid;gap:7px}.dot-row{display:grid;grid-template-columns:minmax(100px,1fr) auto;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid #ffffff12}.dot-row:last-child{border:0}.dot-name{font-size:.94rem}.dots{display:flex;gap:5px;align-items:center}.dot{width:23px;height:23px;border-radius:50%;padding:0;border:1px solid #756b78;background:#17151a;color:#8e8490;font-size:13px;line-height:1}.dot.filled{background:var(--gold);border-color:#e2c38d;color:#251d17}
+.statline{display:flex;justify-content:space-between;gap:10px;align-items:center}.statline strong{color:var(--gold)}.pill{border:1px solid #665565;border-radius:30px;padding:3px 9px;color:#e8d4b5;font-size:.78rem}
+.resource{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid #ffffff12}.resource:last-child{border:0}.stepper{display:flex;align-items:center;gap:7px}.stepper button{padding:4px 10px}.stepper b{min-width:24px;text-align:center}
+.item-list{display:grid;gap:8px}.item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px;border:1px solid #493d4b;border-radius:10px;background:#211d25}.item-main{min-width:0}.item-title{font-weight:650}.item-sub{font-size:.8rem;color:var(--muted)}.item-actions{display:flex;gap:6px;flex-shrink:0}.item-actions button{padding:7px 10px}
+.searchbar{display:flex;gap:8px;margin-bottom:10px}.searchbar input{flex:1}.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.filters button.active{background:#75404c;border-color:#a75a67}
+.modal-backdrop{position:fixed;inset:0;background:#000b;z-index:20;display:none;align-items:flex-end;justify-content:center;padding:12px}.modal-backdrop.show{display:flex}.modal{width:min(720px,100%);max-height:92vh;overflow:auto;background:#211d25;border:1px solid #6a5667;border-radius:18px;padding:17px;box-shadow:0 20px 60px #000b}.modal-head{display:flex;justify-content:space-between;gap:12px;align-items:start}.modal-head h2{font:600 22px Georgia;margin:0}.close{font-size:22px;padding:3px 10px}.modal-body{margin-top:14px}.modal-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.result{background:#151319;border:1px solid #65515d;border-radius:12px;padding:13px;margin-top:12px}.result strong{font-size:1.8rem;color:var(--gold)}.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}.result-grid div{background:#24202a;border-radius:9px;padding:8px}.result-grid b{display:block;font-size:1.3rem}.dice{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.die{width:38px;height:38px;border-radius:9px;border:1px solid #756675;background:#312936;display:grid;place-items:center;font-weight:700}.die.success{background:#31513d;border-color:#6f9d7b}.die.fail{background:#672b38;border-color:#b65b69}
+.notice{border-left:3px solid var(--gold);padding:8px 11px;background:#c6a56b12;color:#d6c9bb;font-size:.85rem;margin:10px 0}.toolbar{display:flex;gap:8px;flex-wrap:wrap}.empty{padding:25px;text-align:center;color:var(--muted);border:1px dashed #554958;border-radius:12px}
+footer{text-align:center;color:#827783;font-size:.75rem;padding:25px 0}
+@media(max-width:760px){.span-8,.span-7,.span-6,.span-5,.span-4,.span-3{grid-column:span 12}.field-grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}.top-actions .optional{display:none}.brand h1{font-size:16px}.app{padding:10px 10px 80px}.tabs{margin:0 -10px;padding-left:10px}.modal-backdrop{padding:0}.modal{border-radius:18px 18px 0 0;max-height:94vh}.modal-grid{grid-template-columns:1fr 1fr}}
+@media(orientation:landscape) and (min-width:761px){.modal-backdrop{align-items:center}.modal{max-height:88vh}}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+ <div class="brand"><div class="sigil">V</div><div><h1>VAMPIRE: THE MASQUERADE</h1><small>V20 · Личный гримуар</small></div></div>
+ <div class="top-actions"><button class="ghost optional" onclick="exportAll()">Экспорт</button><button class="primary" onclick="newCharacter()">＋ Персонаж</button></div>
+</header>
+<nav class="tabs">
+ <button class="tab active" data-page="sheet">Лист персонажа</button>
+ <button class="tab" data-page="library">Библиотека</button>
+ <button class="tab" data-page="rolls">Броски</button>
+ <button class="tab" data-page="settings">Настройки</button>
+</nav>
+
+<section id="page-sheet" class="page active">
+ <div class="section-head"><div><h2>Лист персонажа</h2><p>Изменения сохраняются автоматически на этом устройстве.</p></div><select id="characterSelect" style="max-width:210px" onchange="switchCharacter(this.value)"></select></div>
+ <div class="grid">
+  <div class="card span-12">
+   <div class="field-grid three">
+    <div><label>Имя персонажа</label><input data-field="name" placeholder="Имя"></div>
+    <div><label>Игрок</label><input data-field="player" placeholder="Игрок"></div>
+    <div><label>Хроника</label><input data-field="chronicle" placeholder="Название хроники"></div>
+    <div><label>Клан</label><input data-field="clan" placeholder="Клан"></div>
+    <div><label>Поколение</label><select data-field="generation"><option>13</option><option>12</option><option>11</option><option>10</option><option>9</option><option>8</option><option>7</option><option>6</option><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></div>
+    <div><label>Сир</label><input data-field="sire" placeholder="Создатель"></div>
+    <div><label>Природа</label><input data-field="nature" placeholder="Архетип"></div>
+    <div><label>Поведение</label><input data-field="demeanor" placeholder="Архетип"></div>
+    <div><label>Концепция</label><input data-field="concept" placeholder="Концепция"></div>
+   </div>
+  </div>
+  <div class="card span-4"><h3>Физические атрибуты</h3><div class="dots-list" id="physical"></div></div>
+  <div class="card span-4"><h3>Социальные атрибуты</h3><div class="dots-list" id="social"></div></div>
+  <div class="card span-4"><h3>Умственные атрибуты</h3><div class="dots-list" id="mental"></div></div>
+  <div class="card span-4"><h3>Таланты</h3><div class="dots-list" id="talents"></div><button class="ghost" onclick="addTrait('talents')">＋ Добавить</button></div>
+  <div class="card span-4"><h3>Навыки</h3><div class="dots-list" id="skills"></div><button class="ghost" onclick="addTrait('skills')">＋ Добавить</button></div>
+  <div class="card span-4"><h3>Знания</h3><div class="dots-list" id="knowledges"></div><button class="ghost" onclick="addTrait('knowledges')">＋ Добавить</button></div>
+  <div class="card span-7"><h3>Дисциплины</h3><div id="disciplines" class="item-list"></div><button class="ghost" onclick="addOwned('discipline')">＋ Добавить дисциплину</button></div>
+  <div class="card span-5"><h3>Пути и ритуалы</h3><div id="paths" class="item-list"></div><button class="ghost" onclick="addOwned('path')">＋ Добавить путь</button><button class="ghost" onclick="addOwned('ritual')">＋ Добавить ритуал</button></div>
+  <div class="card span-4"><h3>Добродетели</h3><div class="dots-list" id="virtues"></div></div>
+  <div class="card span-4"><h3>Ресурсы</h3>
+   <div class="resource"><span>Кровь</span><div class="stepper"><button onclick="changeResource('blood',-1)">−</button><b id="bloodVal">0</b><button onclick="changeResource('blood',1)">＋</button></div></div>
+   <div class="resource"><span>Сила воли</span><div class="stepper"><button onclick="changeResource('will',-1)">−</button><b id="willVal">0</b><button onclick="changeResource('will',1)">＋</button></div></div>
+   <div class="resource"><span>Здоровье</span><div class="stepper"><button onclick="changeResource('health',-1)">−</button><b id="healthVal">0</b><button onclick="changeResource('health',1)">＋</button></div></div>
+   <div class="resource"><span>Пункты крови за ход</span><b id="bloodRate">1</b></div>
+   <div class="resource"><span>Максимум крови</span><b id="bloodMax">10</b></div>
+  </div>
+  <div class="card span-4"><h3>Человечность / Путь</h3><div class="field-grid"><div><label>Тип</label><input data-field="pathName" value="Человечность"></div><div><label>Значение</label><input type="number" min="0" max="10" data-field="pathRating"></div></div><div class="notice">Проверки пробуждения и сопротивления frenzy зависят от выбранного пути и добродетелей. Настраивайте значения по правилам хроники.</div></div>
+  <div class="card span-4"><h3>Достоинства и недостатки</h3><div id="merits" class="item-list"></div><button class="ghost" onclick="addOwned('merit')">＋ Добавить</button></div>
+  <div class="card span-12"><h3>Фоны, снаряжение и заметки</h3><div class="field-grid"><div><label>Фоны (название: значение)</label><textarea data-field="backgrounds" placeholder="Ресурсы: 2&#10;Союзники: 3"></textarea></div><div><label>Снаряжение и заметки</label><textarea data-field="notes" placeholder="Предметы, связи, важные сведения..."></textarea></div></div></div>
+ </div>
+</section>
+
+<section id="page-library" class="page">
+ <div class="section-head"><div><h2>Библиотека</h2><p>Справочник правил и редактор собственных элементов.</p></div><button class="primary" onclick="openLibraryEditor()">＋ Новый элемент</button></div>
+ <div class="searchbar"><input id="libSearch" placeholder="Поиск по названию и описанию..." oninput="renderLibrary()"><select id="libCategory" style="max-width:190px" onchange="renderLibrary()"><option value="all">Все категории</option><option>discipline</option><option>ritual</option><option>skill</option><option>talent</option><option>knowledge</option><option>path</option><option>merit</option><option>background</option></select></div>
+ <div class="notice">Встроенные записи — краткие справочные заготовки, а не воспроизведение текста книги V20. Добавляйте собственные описания и точные параметры из используемого вами источника.</div>
+ <div id="libraryList" class="item-list"></div>
+</section>
+
+<section id="page-rolls" class="page">
+ <div class="section-head"><div><h2>Бросок кубов</h2><p>Классический пул d10: успехи, единицы, специализации.</p></div></div>
+ <div class="grid">
+  <div class="card span-6">
+   <h3>Настройка проверки</h3>
+   <div class="field-grid">
+    <div><label>Характеристика / формула</label><input id="rollFormula" value="dexterity + athletics" placeholder="strength + brawl"></div>
+    <div><label>Сложность</label><input id="difficulty" type="number" min="2" max="10" value="6"></div>
+    <div><label>Дополнительные кубы</label><input id="bonusDice" type="number" value="0"></div>
+    <div><label>Штрафные кубы</label><input id="penaltyDice" type="number" min="0" value="0"></div>
+    <div><label>Специализация</label><select id="specialty"><option value="no">Нет</option><option value="yes">Есть (10 повторно бросается)</option></select></div>
+    <div><label>Количество кубов вручную (необязательно)</label><input id="manualPool" type="number" min="0" placeholder="Автоматически по формуле"></div>
+   </div>
+   <div class="toolbar" style="margin-top:12px"><button class="primary" onclick="performRoll()">Бросить d10</button><button onclick="clearRoll()">Сбросить</button></div>
+   <div class="small muted" id="formulaHelp" style="margin-top:9px">Формула понимает названия характеристик и навыков на английском или русском, числа, + и −. Например: dexterity + athletics + 1.</div>
+  </div>
+  <div class="card span-6"><h3>Результат</h3><div id="rollResult" class="empty">Настройте проверку и нажмите «Бросить d10».</div></div>
+  <div class="card span-12"><h3>История бросков</h3><div id="rollHistory" class="item-list"><div class="empty">Бросков пока нет.</div></div></div>
+ </div>
+</section>
+
+<section id="page-settings" class="page">
+ <div class="section-head"><div><h2>Настройки и данные</h2><p>Перенос между устройствами и управление хранилищем.</p></div></div>
+ <div class="grid">
+  <div class="card span-6"><h3>Персонажи</h3><p class="muted small">Создавайте несколько персонажей, переключайтесь между ними и удаляйте ненужные.</p><div class="toolbar"><button class="primary" onclick="newCharacter()">＋ Новый персонаж</button><button class="danger" onclick="deleteCharacter()">Удалить текущего</button></div><div id="characterList" class="item-list" style="margin-top:12px"></div></div>
+  <div class="card span-6"><h3>Импорт и экспорт</h3><p class="muted small">Экспорт сохраняет всех персонажей, библиотеку и историю бросков в JSON-файл.</p><div class="toolbar"><button class="primary" onclick="exportAll()">Экспорт всех данных</button><button onclick="document.getElementById('importFile').click()">Импорт JSON</button><input id="importFile" type="file" accept=".json,application/json" hidden onchange="importAll(event)"></div><div class="notice">Рекомендуется периодически сохранять резервную копию JSON. Локальные данные браузера могут быть очищены системой.</div></div>
+  <div class="card span-12"><h3>Правила V20 и пределы автоматизации</h3><p class="small muted">Для обычных проверок приложение считает пул по введённой формуле, применяет бонусы и штрафы, определяет успехи, отмену успехов единицами и специализацию. Сложные эффекты дисциплин, ритуалов, поколений и достоинств требуют индивидуальных правил — их можно задать в карточке элемента и применять как модификаторы. Приложение не подменяет решение Рассказчика.</p><div class="field-grid"><div><label>Сложность по умолчанию</label><input id="defaultDifficulty" type="number" min="2" max="10" value="6" onchange="saveDefaultDifficulty()"></div><div><label>Правило единиц</label><select id="onesRule" onchange="saveSettings()"><option value="cancel">Единицы отменяют успехи</option><option value="botch">Провал только если нет успехов и выпала единица</option></select></div></div></div>
+ </div>
+</section>
+<footer>V20 Companion · автономный файл · данные хранятся в браузере этого устройства</footer>
+</div>
+
+<div id="modalBackdrop" class="modal-backdrop" onclick="if(event.target===this)closeModal()"><div class="modal"><div class="modal-head"><h2 id="modalTitle">Элемент</h2><button class="close" onclick="closeModal()">×</button></div><div id="modalBody" class="modal-body"></div></div></div>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const uid=()=>Math.random().toString(36).slice(2,10);
+const defaultLibrary=[
+ {id:'d-auspex',name:'Прорицание (Auspex)',category:'discipline',level:1,description:'Обострённое восприятие и сверхъестественное понимание скрытых деталей. Заполните уровни и конкретные эффекты согласно книге вашей хроники.',formula:'perception + alertness',difficulty:6,bonus:0,author:false},
+ {id:'d-celerity',name:'Стремительность (Celerity)',category:'discipline',level:1,description:'Сверхъестественная скорость и реакция. В V20 дополнительные действия и затраты крови регулируются отдельными правилами.',formula:'',difficulty:6,bonus:0,author:false},
+ {id:'d-dominate',name:'Доминирование (Dominate)',category:'discipline',level:1,description:'Воздействие на волю и поведение цели. Условия применения и сопротивление зависят от уровня эффекта.',formula:'manipulation + leadership',difficulty:6,bonus:0,author:false},
+ {id:'d-obfuscate',name:'Затемнение (Obfuscate)',category:'discipline',level:1,description:'Сверхъестественное сокрытие присутствия и личности. Укажите конкретную способность и её условия.',formula:'',difficulty:6,bonus:0,author:false},
+ {id:'d-potence',name:'Могущество (Potence)',category:'discipline',level:1,description:'Сверхъестественная физическая сила. Внесите применяемый эффект в поле модификаторов.',formula:'strength + brawl',difficulty:6,bonus:0,author:false},
+ {id:'d-presence',name:'Присутствие (Presence)',category:'discipline',level:1,description:'Воздействие на эмоции и отношение окружающих.',formula:'charisma + expression',difficulty:6,bonus:0,author:false},
+ {id:'d-protean',name:'Изменчивость (Protean)',category:'discipline',level:1,description:'Изменение тела и его свойств. Конкретные формы и эффекты зависят от уровня.',formula:'',difficulty:6,bonus:0,author:false},
+ {id:'d-vicissitude',name:'Висцисситуда (Vicissitude)',category:'discipline',level:1,description:'Изменение плоти и костей. Укажите инструменты, время и проверку для выбранного эффекта.',formula:'dexterity + bodycraft',difficulty:6,bonus:0,author:false},
+ {id:'s-alert',name:'Бдительность (Alertness)',category:'skill',level:0,description:'Замечать угрозы, детали и изменения обстановки.',formula:'perception + alertness',difficulty:6,author:false},
+ {id:'s-athletics',name:'Атлетика (Athletics)',category:'skill',level:0,description:'Бег, прыжки, плавание и другие физические действия.',formula:'dexterity + athletics',difficulty:6,author:false},
+ {id:'s-brawl',name:'Драка (Brawl)',category:'skill',level:0,description:'Безоружный бой и применение естественного оружия.',formula:'strength + brawl',difficulty:6,author:false},
+ {id:'s-dodge',name:'Уклонение (Dodge)',category:'skill',level:0,description:'Избегание атак и опасностей.',formula:'dexterity + dodge',difficulty:6,author:false},
+ {id:'s-investigation',name:'Расследование (Investigation)',category:'knowledge',level:0,description:'Поиск улик, анализ и построение версий.',formula:'perception + investigation',difficulty:6,author:false},
+ {id:'s-occult',name:'Оккультизм (Occult)',category:'knowledge',level:0,description:'Знание сверхъестественных традиций и явлений.',formula:'intelligence + occult',difficulty:6,author:false},
+ {id:'s-stealth',name:'Скрытность (Stealth)',category:'skill',level:0,description:'Передвижение и действия без привлечения внимания.',formula:'dexterity + stealth',difficulty:6,author:false},
+ {id:'s-subterfuge',name:'Хитрость (Subterfuge)',category:'talent',level:0,description:'Обман, сокрытие намерений и манипуляция информацией.',formula:'manipulation + subterfuge',difficulty:6,author:false},
+ {id:'p-humanity',name:'Человечность (Humanity)',category:'path',level:0,description:'Путь моральных принципов. Значение и проверки определяются хроникой.',formula:'',difficulty:6,author:false},
+ {id:'r-example',name:'Пример авторского ритуала',category:'ritual',level:1,description:'Замените эту запись собственным ритуалом. Укажите время, компоненты, проверку и последствия.',formula:'intelligence + occult',difficulty:6,author:true}
+];
+const attrGroups={physical:[['Сила','strength'],['Ловкость','dexterity'],['Выносливость','stamina']],social:[['Харизма','charisma'],['Манипулирование','manipulation'],['Внешность','appearance']],mental:[['Восприятие','perception'],['Интеллект','intelligence'],['Сообразительность','wits']],talents:[['Бдительность','alertness'],['Атлетика','athletics'],['Драка','brawl'],['Уклонение','dodge'],['Эмпатия','empathy'],['Экспрессия','expression'],['Запугивание','intimidation'],['Лидерство','leadership'],['Уличное чутьё','streetwise'],['Хитрость','subterfuge']],skills:[['Животные','animal ken'],['Ремёсла','crafts'],['Вождение','drive'],['Этикет','etiquette'],['Огнестрельное оружие','firearms'],['Фехтование','melee'],['Выступление','performance'],['Скрытность','stealth'],['Выживание','survival']],knowledges:[['Академические знания','academics'],['Компьютеры','computer'],['Финансы','finance'],['Расследование','investigation'],['Право','law'],['Медицина','medicine'],['Оккультизм','occult'],['Политика','politics'],['Наука','science']],virtues:[['Совесть / Убеждённость','conscience'],['Самоконтроль / Инстинкты','selfcontrol'],['Мужество','courage']]};
+const blankChar=(name='Новый персонаж')=>({id:uid(),name,player:'',chronicle:'',clan:'',generation:'13',sire:'',nature:'',demeanor:'',concept:'',pathName:'Человечность',pathRating:0,backgrounds:'',notes:'',traits:{},owned:[],resources:{blood:0,will:0,health:0},virtues:{},extras:{}});
+let state=loadState(), currentId=state.currentId||state.characters[0].id, lastRoll=null;
+function loadState(){try{let x=JSON.parse(localStorage.getItem('vtm20_companion'));if(x&&x.characters?.length)return x}catch(e){}let c=blankChar('Новый персонаж');return{characters:[c],currentId:c.id,library:defaultLibrary,history:[],settings:{difficulty:6,ones:'cancel'}}}
+function save(){localStorage.setItem('vtm20_companion',JSON.stringify(state))}
+function current(){return state.characters.find(c=>c.id===currentId)||state.characters[0]}
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function init(){renderCharacterSelect();renderSheet();renderLibrary();renderHistory();$('#defaultDifficulty').value=state.settings?.difficulty||6;$('#onesRule').value=state.settings?.ones||'cancel';$$('.tab').forEach(b=>b.onclick=()=>showPage(b.dataset.page))}
+function showPage(p){$$('.tab').forEach(b=>b.classList.toggle('active',b.dataset.page===p));$$('.page').forEach(x=>x.classList.toggle('active',x.id==='page-'+p))}
+function renderCharacterSelect(){let s=$('#characterSelect');s.innerHTML=state.characters.map(c=>`<option value="${c.id}" ${c.id===currentId?'selected':''}>${esc(c.name||'Без имени')}</option>`).join('');$('#characterList').innerHTML=state.characters.map(c=>`<div class="item"><div class="item-main"><div class="item-title">${esc(c.name||'Без имени')}</div><div class="item-sub">${esc(c.clan||'Клан не указан')} · поколение ${esc(c.generation||'?')}</div></div><button onclick="switchCharacter('${c.id}')">Открыть</button></div>`).join('')}
+function switchCharacter(id){currentId=id;state.currentId=id;save();renderCharacterSelect();renderSheet()}
+function newCharacter(){let c=blankChar('Новый персонаж');state.characters.push(c);currentId=c.id;state.currentId=c.id;save();renderCharacterSelect();renderSheet();showPage('sheet')}
+function deleteCharacter(){if(state.characters.length<2){alert('Нельзя удалить последнего персонажа.');return}if(!confirm('Удалить текущего персонажа?'))return;state.characters=state.characters.filter(c=>c.id!==currentId);currentId=state.characters[0].id;state.currentId=currentId;save();renderCharacterSelect();renderSheet()}
+function renderSheet(){let c=current();$$('[data-field]').forEach(el=>{let k=el.dataset.field;if(document.activeElement!==el)el.value=c[k]??'';el.oninput=()=>{c[k]=el.type==='number'?Number(el.value):el.value;if(k==='name')renderCharacterSelect();save()}});Object.entries(attrGroups).forEach(([group,items])=>{let el=$('#'+group);el.innerHTML=items.map(([label,key])=>dotRow(label,key,group)).join('')});renderOwned();['blood','will','health'].forEach(k=>$('#'+k+'Val').textContent=c.resources[k]||0);let gen=Number(c.generation||13);$('#bloodRate').textContent=gen<=4?4:gen<=6?3:gen<=8?2:1;$('#bloodMax').textContent=gen<=4?50:gen<=6?40:gen<=8?30:gen<=10?20:10}
+function dotRow(label,key,group){let c=current(),v=group==='virtues'?(c.virtues[key]||0):(c.traits[key]||0);return `<div class="dot-row"><span class="dot-name">${esc(label)}</span><div class="dots">${[1,2,3,4,5].map(n=>`<button class="dot ${n<=v?'filled':''}" aria-label="${label} ${n}" onclick="setDot('${group}','${key}',${n})">${n<=v?'●':'○'}</button>`).join('')}</div></div>`}
+function setDot(group,key,n){let c=current(),obj=group==='virtues'?c.virtues:c.traits;obj[key]=obj[key]===n? n-1:n;save();renderSheet()}
+function addTrait(group){let name=prompt('Название характеристики:');if(!name)return;let key=name.toLowerCase().replace(/\s+/g,'_');attrGroups[group].push([name,key]);save();renderSheet()}
+function renderOwned(){let c=current();$('#disciplines').innerHTML=ownedHTML(c,'discipline');$('#paths').innerHTML=ownedHTML(c,'path')+ownedHTML(c,'ritual');$('#merits').innerHTML=ownedHTML(c,'merit')}
+function ownedHTML(c,cat){let arr=c.owned.filter(x=>x.category===cat);return arr.map(x=>`<div class="item"><div class="item-main" onclick="openOwned('${x.id}')"><div class="item-title">${esc(x.name)} <span class="pill">${x.rating||0}</span></div><div class="item-sub">${esc(x.note||'Нажмите для подробностей и проверки')}</div></div><div class="item-actions"><button onclick="openOwned('${x.id}')">Открыть</button></div></div>`).join('')}
+function addOwned(category){let libcat=category==='discipline'?'discipline':category;let opts=state.library.filter(x=>x.category===libcat);let name=prompt('Название элемента (можно ввести авторское):');if(!name)return;let found=opts.find(x=>x.name.toLowerCase()===name.toLowerCase());let entry={id:uid(),name,category,rating:found?.level||0,note:found?.description||'',formula:found?.formula||'',difficulty:found?.difficulty||6,bonus:0};current().owned.push(entry);save();renderOwned()}
+function openOwned(id){let x=current().owned.find(z=>z.id===id);if(!x)return;openModal(x.name,`<div class="modal-grid"><div><label>Уровень / значение</label><input id="oRating" type="number" min="0" max="10" value="${x.rating||0}"></div><div><label>Бонусные кубы</label><input id="oBonus" type="number" value="${x.bonus||0}"></div><div><label>Формула проверки</label><input id="oFormula" value="${esc(x.formula||'')}" placeholder="dexterity + athletics"></div><div><label>Сложность</label><input id="oDiff" type="number" min="2" max="10" value="${x.difficulty||6}"></div></div><p><label>Заметка / описание</label><textarea id="oNote">${esc(x.note||'')}</textarea></p><div class="toolbar"><button class="primary" onclick="saveOwned('${id}')">Сохранить</button><button onclick="rollOwned('${id}')">Проверить</button><button class="danger" onclick="removeOwned('${id}')">Удалить</button></div>`)}
+function saveOwned(id){let x=current().owned.find(z=>z.id===id);x.rating=Number($('#oRating').value);x.bonus=Number($('#oBonus').value);x.formula=$('#oFormula').value;x.difficulty=Number($('#oDiff').value);x.note=$('#oNote').value;save();closeModal();renderOwned()}
+function removeOwned(id){if(!confirm('Удалить запись с листа?'))return;current().owned=current().owned.filter(x=>x.id!==id);save();closeModal();renderOwned()}
+function rollOwned(id){let x=current().owned.find(z=>z.id===id);closeModal();showPage('rolls');$('#rollFormula').value=x.formula||'';$('#difficulty').value=x.difficulty||6;$('#bonusDice').value=x.bonus||0;$('#manualPool').value=''}
+function renderLibrary(){let q=$('#libSearch').value.toLowerCase(),cat=$('#libCategory').value;let items=state.library.filter(x=>(cat==='all'||x.category===cat)&&(x.name+' '+x.description).toLowerCase().includes(q));$('#libraryList').innerHTML=items.length?items.map(x=>`<div class="item"><div class="item-main"><div class="item-title">${esc(x.name)} ${x.author?'<span class="pill">Авторское</span>':''}</div><div class="item-sub">${esc(catName(x.category))} · ${x.level?'Уровень '+x.level:'справочная запись'} · ${esc(x.formula||'Без формулы')}</div><div class="small muted">${esc(x.description||'')}</div></div><div class="item-actions"><button onclick="viewLibrary('${x.id}')">Открыть</button></div></div>`).join(''):'<div class="empty">Ничего не найдено. Добавьте собственный элемент.</div>'}
+function catName(c){return({discipline:'Дисциплина',ritual:'Ритуал',skill:'Навык',talent:'Талант',knowledge:'Знание',path:'Путь',merit:'Достоинство / недостаток',background:'Фон'})[c]||c}
+function viewLibrary(id){let x=state.library.find(z=>z.id===id);openModal(x.name,`<div class="statline"><span class="pill">${catName(x.category)}</span><span class="muted">Уровень ${x.level||'—'}</span></div><p>${esc(x.description)}</p><div class="result"><b>Формула:</b> ${esc(x.formula||'не задана')}<br><b>Сложность:</b> ${x.difficulty||6}<br><b>Доп. кубы:</b> ${x.bonus||0}</div><div class="toolbar" style="margin-top:12px"><button class="primary" onclick="editLibrary('${id}')">Редактировать</button><button onclick="addLibraryToSheet('${id}')">Добавить на лист</button></div>`)}
+function openLibraryEditor(){editLibrary(null)}
+function editLibrary(id){let x=id?state.library.find(z=>z.id===id):{name:'',category:'discipline',level:1,description:'',formula:'',difficulty:6,bonus:0,author:true};openModal(id?'Редактирование элемента':'Новый элемент',`<div class="modal-grid"><div><label>Название</label><input id="lName" value="${esc(x.name)}"></div><div><label>Категория</label><select id="lCat">${['discipline','ritual','skill','talent','knowledge','path','merit','background'].map(c=>`<option value="${c}" ${x.category===c?'selected':''}>${catName(c)}</option>`).join('')}</select></div><div><label>Уровень</label><input id="lLevel" type="number" min="0" max="10" value="${x.level||0}"></div><div><label>Сложность</label><input id="lDiff" type="number" min="2" max="10" value="${x.difficulty||6}"></div><div><label>Формула пула</label><input id="lFormula" value="${esc(x.formula||'')}" placeholder="intelligence + occult"></div><div><label>Дополнительные кубы</label><input id="lBonus" type="number" value="${x.bonus||0}"></div></div><p><label>Описание / эффект / условия</label><textarea id="lDesc">${esc(x.description||'')}</textarea></p><div class="toolbar"><button class="primary" onclick="saveLibrary('${id||''}')">Сохранить</button>${id?`<button class="danger" onclick="deleteLibrary('${id}')">Удалить</button>`:''}</div>`)}
+function saveLibrary(id){let obj={id:id||uid(),name:$('#lName').value.trim(),category:$('#lCat').value,level:Number($('#lLevel').value),difficulty:Number($('#lDiff').value),formula:$('#lFormula').value.trim(),bonus:Number($('#lBonus').value),description:$('#lDesc').value,author:true};if(!obj.name){alert('Введите название');return}if(id)state.library=state.library.map(x=>x.id===id?obj:x);else state.library.unshift(obj);save();closeModal();renderLibrary()}
+function deleteLibrary(id){if(!confirm('Удалить элемент из библиотеки?'))return;state.library=state.library.filter(x=>x.id!==id);save();closeModal();renderLibrary()}
+function addLibraryToSheet(id){let x=state.library.find(z=>z.id===id),c=current();c.owned.push({id:uid(),name:x.name,category:x.category,rating:x.level||0,note:x.description,formula:x.formula||'',difficulty:x.difficulty||6,bonus:x.bonus||0});save();closeModal();renderOwned();showPage('sheet')}
+function openModal(title,body){$('#modalTitle').textContent=title;$('#modalBody').innerHTML=body;$('#modalBackdrop').classList.add('show')}
+function closeModal(){$('#modalBackdrop').classList.remove('show')}
+function changeResource(k,d){let c=current(),max=k==='blood'?Number($('#bloodMax').textContent):k==='will'?10:7;c.resources[k]=Math.max(0,Math.min(max,(c.resources[k]||0)+d));save();renderSheet()}
+function normalize(s){return s.toLowerCase().replace(/[ё]/g,'е').replace(/[^a-zа-я0-9_ ]/g,' ').trim()}
+const aliases={strength:['сила'],dexterity:['ловкость'],stamina:['выносливость'],charisma:['харизма'],manipulation:['манипулирование'],appearance:['внешность'],perception:['восприятие'],intelligence:['интеллект'],wits:['сообразительность'],alertness:['бдительность'],athletics:['атлетика'],brawl:['драка'],dodge:['уклонение'],empathy:['эмпатия'],expression:['экспрессия'],intimidation:['запугивание'],leadership:['лидерство'],streetwise:['уличное чутье','уличное чутьё'],subterfuge:['хитрость'],stealth:['скрытность'],investigation:['расследование'],occult:['оккультизм'],medicine:['медицина'],academics:['академические знания'],firearms:['огнестрельное оружие'],melee:['фехтование']};
+function valueForToken(token){let key=normalize(token).replace(/\s+/g,' ');let c=current();for(let group of Object.values(attrGroups)){for(let [label,k] of group){if(normalize(k)===key||normalize(label)===key)return group===attrGroups.virtues?(c.virtues[k]||0):(c.traits[k]||0)}}for(let [eng,ru] of Object.entries(aliases)){if(key===eng||ru.some(x=>normalize(x)===key)){for(let group of Object.values(attrGroups))for(let [label,k] of group)if(k===eng)return group===attrGroups.virtues?(c.virtues[k]||0):(c.traits[k]||0)}}let owned=c.owned.find(x=>normalize(x.name)===key);return owned?.rating||0}
+function calculateFormula(formula){if(!formula.trim())return 0;let expr=formula.replace(/\bplus\b/gi,'+').replace(/\bminus\b/gi,'-');let tokens=expr.match(/[a-zA-Zа-яА-ЯёЁ_ ]+|[+-]|\d+(?:\.\d+)?/g)||[];let total=0,sign=1,buffer='';for(let t of tokens){t=t.trim();if(!t)continue;if(t==='+'||t==='-'){if(buffer){total+=sign*(/^\d/.test(buffer)?Number(buffer):valueForToken(buffer));buffer=''}sign=t==='+'?1:-1}else buffer=buffer?buffer+' '+t:t}if(buffer)total+=sign*(/^\d/.test(buffer)?Number(buffer):valueForToken(buffer));return Math.max(0,Math.floor(total))}
+function performRoll(){let formula=$('#rollFormula').value,pool=$('#manualPool').value!==''?Number($('#manualPool').value):calculateFormula(formula);pool=Math.max(0,Math.min(50,pool+Number($('#bonusDice').value||0)-Number($('#penaltyDice').value||0)));let diff=Math.max(2,Math.min(10,Number($('#difficulty').value||6))),special=$('#specialty').value==='yes';let dice=Array.from({length:pool},()=>1+Math.floor(Math.random()*10)),extra=[];if(special){let i=0;while(i<dice.length){if(dice[i]===10){extra.push(1+Math.floor(Math.random()*10));}i++}}let all=dice.concat(extra),success=all.filter(n=>n>=diff).length,ones=all.filter(n=>n===1).length,net=state.settings.ones==='cancel'?Math.max(0,success-ones):success,botch=success===0&&ones>0;let outcome=botch?'Провал':net===0?'Нет успехов':net===1?'Один успех':net+' успехов';let res={formula,pool,diff,special,dice,extra,success,ones,net,botch,outcome,time:new Date().toLocaleTimeString()};lastRoll=res;let diceHtml=all.map(n=>`<span class="die ${n===1?'fail':n>=diff?'success':''}">${n}</span>`).join('');$('#rollResult').innerHTML=`<div class="statline"><span class="pill">${esc(outcome)}</span><span class="muted small">${pool} куб. · сложность ${diff}</span></div><div class="dice">${diceHtml||'Нет кубов'}</div><div class="result-grid"><div><b>${success}</b><span class="small muted">Успехи</span></div><div><b>${ones}</b><span class="small muted">Единицы</span></div><div><b>${net}</b><span class="small muted">Итог</span></div></div><p class="small muted">Формула: ${esc(formula||'ручной пул')}${extra.length?' · дополнительные броски специализации: '+extra.length:''}</p><button style="margin-top:8px" onclick="saveRollToHistory()">Сохранить в историю</button>`}
+function saveRollToHistory(){if(!lastRoll)return;state.history.unshift({...lastRoll,id:uid(),character:current().name});state.history=state.history.slice(0,100);save();renderHistory()}
+function renderHistory(){$('#rollHistory').innerHTML=state.history.length?state.history.map(x=>`<div class="item"><div class="item-main"><div class="item-title">${esc(x.outcome)} · ${esc(x.character||'Персонаж')}</div><div class="item-sub">${esc(x.formula||'ручной пул')} · ${x.pool} куб. · сложность ${x.diff} · ${esc(x.time||'')}</div></div><div class="item-actions"><span class="pill">${x.net} успех.</span></div></div>`).join(''):'<div class="empty">Бросков пока нет.</div>'}
+function clearRoll(){$('#rollResult').innerHTML='<div class="empty">Настройте проверку и нажмите «Бросить d10».</div>';$('#manualPool').value='';lastRoll=null}
+function saveDefaultDifficulty(){state.settings.difficulty=Number($('#defaultDifficulty').value);$('#difficulty').value=state.settings.difficulty;save()}
+function saveSettings(){state.settings.ones=$('#onesRule').value;save()}
+function exportAll(){let blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='vtm-v20-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click();URL.revokeObjectURL(url)}
+function importAll(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!x.characters||!x.library)throw Error('Неверный формат');if(!confirm('Импорт заменит текущие данные приложения. Продолжить?'))return;state=x;currentId=state.currentId||state.characters[0].id;save();init();alert('Импорт завершён')}catch(err){alert('Не удалось импортировать: '+err.message)}};r.readAsText(f);e.target.value=''}
+init();
+</script>
+</body></html>

@@ -1,0 +1,77 @@
+{
+    "schemaVersion":  1,
+    "templateVersion":  "3.1",
+    "projectType":  "new",
+    "status":  "READY",
+    "updatedAt":  "2026-12-23",
+    "steps":  [
+                  {
+                      "id":  "inventory",
+                      "status":  "PASSED",
+                      "evidence":  "Два исходных HTML сохранены; SHA256 совпадают; git master, Node 24.15.0, npm 11.12.1, Git 2.54.0.",
+                      "blocker":  null,
+                      "nextAction":  null
+                  },
+                  {
+                      "id":  "structure",
+                      "status":  "PASSED",
+                      "evidence":  "src, tests, package.json, package-lock.json, vite.config.ts, tsconfig.json, eslint.config.js и рабочие документы созданы.",
+                      "blocker":  null,
+                      "nextAction":  null
+                  },
+                  {
+                      "id":  "decisions",
+                      "status":  "PASSED",
+                      "evidence":  "Пользователь подтвердил три решения в диалоге 2026-12-23; ADR-0001 и ADR-0002.",
+                      "blocker":  null,
+                      "nextAction":  null
+                  },
+                  {
+                      "id":  "tool-review",
+                      "status":  "PASSED",
+                      "evidence":  "Согласованные пакеты установлены, npm ls, typecheck/lint, Vitest, Chromium smoke фактически выполнены.",
+                      "blocker":  null,
+                      "nextAction":  null
+                  },
+                  {
+                      "id":  "tool-install",
+                      "status":  "PASSED",
+                      "evidence":  "npm install exit 0, 531 packages; Playwright Chromium в .npm/playwright; производственный npm audit 0 уязвимостей.",
+                      "blocker":  null,
+                      "nextAction":  null
+                  },
+                  {
+                      "id":  "environment",
+                      "status":  "PASSED",
+                      "evidence":  "Проверены tsc, ESLint, Prettier, dev, web/standalone/PWA; package-lock.json.",
+                      "blocker":  null,
+                      "nextAction":  null
+                  },
+                  {
+                      "id":  "role-skills",
+                      "status":  "PASSED",
+                      "evidence":  "9 проектных ролевых/процессных скиллов и 3 модульных: engine-resources, database-companion, character-sheet.",
+                      "blocker":  null,
+                      "nextAction":  null
+                  },
+                  {
+                      "id":  "validation",
+                      "status":  "PASSED",
+                      "evidence":  "Технический smoke: 1/1 Vitest и 1/1 Chromium, код завершения 0. Тестовый харнесс и команды задокументированы.",
+                      "blocker":  null,
+                      "nextAction":  null
+                  },
+                  {
+                      "id":  "handover",
+                      "status":  "PASSED",
+                      "evidence":  "doc/bootstrap/report.md, ADR, первая авторизованная спека B19/B20. Остаточные ограничения HarmonyOS, первоисточники V20 и публикация отмечены.",
+                      "blocker":  null,
+                      "nextAction":  null
+                  }
+              ],
+    "pendingApprovals":  [
+                             "Приёмка реализации B19/B20 пользователем",
+                             "Коммиты/пуши — по отдельной просьбе",
+                             "Источники V20 и реальные устройства — отдельная проверка"
+                         ]
+}

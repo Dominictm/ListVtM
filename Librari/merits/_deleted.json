@@ -1,0 +1,78 @@
+[
+  {
+    "storedName": "merits__test_hasart_merit__physical",
+    "kind": "library-json",
+    "dir": "merits",
+    "slug": "test_hasart_merit",
+    "category": "physical",
+    "name": "__TEST_HASART_MERIT__",
+    "display": "__TEST_HASART_MERIT__",
+    "custom": true,
+    "deletedAt": "2026-11-22T15:11:34.361Z",
+    "snapshot": {
+      "slug": "test_hasart_merit",
+      "name": "__TEST_HASART_MERIT__",
+      "points": 1,
+      "description": "x",
+      "category": "physical",
+      "custom": true
+    }
+  },
+  {
+    "storedName": "merits__cdp_i_testovoe_dostoinstvo__physical",
+    "kind": "library-json",
+    "dir": "merits",
+    "slug": "cdp_i_testovoe_dostoinstvo",
+    "category": "physical",
+    "name": "__CDP_I_Тестовое достоинство",
+    "display": "__CDP_I_Тестовое достоинство",
+    "custom": true,
+    "deletedAt": "2026-11-22T15:11:34.848Z",
+    "snapshot": {
+      "slug": "cdp_i_testovoe_dostoinstvo",
+      "name": "__CDP_I_Тестовое достоинство",
+      "points": 3,
+      "description": "Обновлено",
+      "category": "physical",
+      "custom": true
+    }
+  },
+  {
+    "storedName": "merits__test_hasart_merit__physical",
+    "kind": "library-json",
+    "dir": "merits",
+    "slug": "test_hasart_merit",
+    "category": "physical",
+    "name": "__TEST_HASART_MERIT__",
+    "display": "__TEST_HASART_MERIT__",
+    "custom": true,
+    "deletedAt": "2026-12-17T00:07:16.771Z",
+    "snapshot": {
+      "slug": "test_hasart_merit",
+      "name": "__TEST_HASART_MERIT__",
+      "points": 1,
+      "description": "x",
+      "category": "physical",
+      "custom": true
+    }
+  },
+  {
+    "storedName": "merits__cdp_i_testovoe_dostoinstvo__physical",
+    "kind": "library-json",
+    "dir": "merits",
+    "slug": "cdp_i_testovoe_dostoinstvo",
+    "category": "physical",
+    "name": "__CDP_I_Тестовое достоинство",
+    "display": "__CDP_I_Тестовое достоинство",
+    "custom": true,
+    "deletedAt": "2026-12-17T00:07:17.196Z",
+    "snapshot": {
+      "slug": "cdp_i_testovoe_dostoinstvo",
+      "name": "__CDP_I_Тестовое достоинство",
+      "points": 3,
+      "description": "Обновлено",
+      "category": "physical",
+      "custom": true
+    }
+  }
+]

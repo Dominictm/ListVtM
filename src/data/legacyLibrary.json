@@ -1,0 +1,190 @@
+[
+  {
+    "id": "d-auspex",
+    "name": "Прорицание (Auspex)",
+    "category": "discipline",
+    "level": 1,
+    "description": "Обострённое восприятие и сверхъестественное понимание скрытых деталей. Заполните уровни и конкретные эффекты согласно книге вашей хроники.",
+    "formula": "perception + alertness",
+    "difficulty": 6,
+    "bonus": 0,
+    "author": false
+  },
+  {
+    "id": "d-celerity",
+    "name": "Стремительность (Celerity)",
+    "category": "discipline",
+    "level": 1,
+    "description": "Сверхъестественная скорость и реакция. В V20 дополнительные действия и затраты крови регулируются отдельными правилами.",
+    "formula": "",
+    "difficulty": 6,
+    "bonus": 0,
+    "author": false
+  },
+  {
+    "id": "d-dominate",
+    "name": "Доминирование (Dominate)",
+    "category": "discipline",
+    "level": 1,
+    "description": "Воздействие на волю и поведение цели. Условия применения и сопротивление зависят от уровня эффекта.",
+    "formula": "manipulation + leadership",
+    "difficulty": 6,
+    "bonus": 0,
+    "author": false
+  },
+  {
+    "id": "d-obfuscate",
+    "name": "Затемнение (Obfuscate)",
+    "category": "discipline",
+    "level": 1,
+    "description": "Сверхъестественное сокрытие присутствия и личности. Укажите конкретную способность и её условия.",
+    "formula": "",
+    "difficulty": 6,
+    "bonus": 0,
+    "author": false
+  },
+  {
+    "id": "d-potence",
+    "name": "Могущество (Potence)",
+    "category": "discipline",
+    "level": 1,
+    "description": "Сверхъестественная физическая сила. Внесите применяемый эффект в поле модификаторов.",
+    "formula": "strength + brawl",
+    "difficulty": 6,
+    "bonus": 0,
+    "author": false
+  },
+  {
+    "id": "d-presence",
+    "name": "Присутствие (Presence)",
+    "category": "discipline",
+    "level": 1,
+    "description": "Воздействие на эмоции и отношение окружающих.",
+    "formula": "charisma + expression",
+    "difficulty": 6,
+    "bonus": 0,
+    "author": false
+  },
+  {
+    "id": "d-protean",
+    "name": "Изменчивость (Protean)",
+    "category": "discipline",
+    "level": 1,
+    "description": "Изменение тела и его свойств. Конкретные формы и эффекты зависят от уровня.",
+    "formula": "",
+    "difficulty": 6,
+    "bonus": 0,
+    "author": false
+  },
+  {
+    "id": "d-vicissitude",
+    "name": "Висцисситуда (Vicissitude)",
+    "category": "discipline",
+    "level": 1,
+    "description": "Изменение плоти и костей. Укажите инструменты, время и проверку для выбранного эффекта.",
+    "formula": "dexterity + bodycraft",
+    "difficulty": 6,
+    "bonus": 0,
+    "author": false
+  },
+  {
+    "id": "s-alert",
+    "name": "Бдительность (Alertness)",
+    "category": "skill",
+    "level": 0,
+    "description": "Замечать угрозы, детали и изменения обстановки.",
+    "formula": "perception + alertness",
+    "difficulty": 6,
+    "author": false
+  },
+  {
+    "id": "s-athletics",
+    "name": "Атлетика (Athletics)",
+    "category": "skill",
+    "level": 0,
+    "description": "Бег, прыжки, плавание и другие физические действия.",
+    "formula": "dexterity + athletics",
+    "difficulty": 6,
+    "author": false
+  },
+  {
+    "id": "s-brawl",
+    "name": "Драка (Brawl)",
+    "category": "skill",
+    "level": 0,
+    "description": "Безоружный бой и применение естественного оружия.",
+    "formula": "strength + brawl",
+    "difficulty": 6,
+    "author": false
+  },
+  {
+    "id": "s-dodge",
+    "name": "Уклонение (Dodge)",
+    "category": "skill",
+    "level": 0,
+    "description": "Избегание атак и опасностей.",
+    "formula": "dexterity + dodge",
+    "difficulty": 6,
+    "author": false
+  },
+  {
+    "id": "s-investigation",
+    "name": "Расследование (Investigation)",
+    "category": "knowledge",
+    "level": 0,
+    "description": "Поиск улик, анализ и построение версий.",
+    "formula": "perception + investigation",
+    "difficulty": 6,
+    "author": false
+  },
+  {
+    "id": "s-occult",
+    "name": "Оккультизм (Occult)",
+    "category": "knowledge",
+    "level": 0,
+    "description": "Знание сверхъестественных традиций и явлений.",
+    "formula": "intelligence + occult",
+    "difficulty": 6,
+    "author": false
+  },
+  {
+    "id": "s-stealth",
+    "name": "Скрытность (Stealth)",
+    "category": "skill",
+    "level": 0,
+    "description": "Передвижение и действия без привлечения внимания.",
+    "formula": "dexterity + stealth",
+    "difficulty": 6,
+    "author": false
+  },
+  {
+    "id": "s-subterfuge",
+    "name": "Хитрость (Subterfuge)",
+    "category": "talent",
+    "level": 0,
+    "description": "Обман, сокрытие намерений и манипуляция информацией.",
+    "formula": "manipulation + subterfuge",
+    "difficulty": 6,
+    "author": false
+  },
+  {
+    "id": "p-humanity",
+    "name": "Человечность (Humanity)",
+    "category": "path",
+    "level": 0,
+    "description": "Путь моральных принципов. Значение и проверки определяются хроникой.",
+    "formula": "",
+    "difficulty": 6,
+    "author": false
+  },
+  {
+    "id": "r-example",
+    "name": "Пример авторского ритуала",
+    "category": "ritual",
+    "level": 1,
+    "description": "Замените эту запись собственным ритуалом. Укажите время, компоненты, проверку и последствия.",
+    "formula": "intelligence + occult",
+    "difficulty": 6,
+    "author": true
+  }
+]

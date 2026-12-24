@@ -1,0 +1,53 @@
+/*
+ * Стили UI-компонентов coss.com/ui (github.com/cosscom/ui, MIT).
+ * Подключены только слои theme и utilities, БЕЗ preflight (reset) —
+ * чтобы не затронуть утверждённые стили листа (src/styles/sheet.css, app.css).
+ * Токены @theme спроектированы по палитре docs/DESIGN_SYSTEM.md.
+ */
+
+@layer theme, base, components, utilities;
+
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+/* Тёмная тема в проекте не используется — отключаем media-вариант dark,
+   чтобы dark:-классы не срабатывали по prefers-color-scheme системы. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Палитра VTM (docs/DESIGN_SYSTEM.md): бумага, текст, золото, бордо, линия */
+  --color-background: #f6f0e1;
+  --color-foreground: #24231f;
+  --color-card: #f6f0e1;
+  --color-card-foreground: #24231f;
+  --color-popover: #f6f0e1;
+  --color-popover-foreground: #24231f;
+  --color-primary: #896c36;
+  --color-primary-foreground: #f6f0e1;
+  --color-secondary: #e5dcc8;
+  --color-secondary-foreground: #24231f;
+  --color-muted: #ece5d4;
+  --color-muted-foreground: #625b4f;
+  --color-accent: #896c36;
+  --color-accent-foreground: #24231f;
+  --color-destructive: #782c3a;
+  --color-destructive-foreground: #f6f0e1;
+  --color-border: #8d8170;
+  --color-input: #8d8170;
+  --color-ring: #896c36;
+  --color-success: #4a7a5b;
+  --color-success-foreground: #2f5d45;
+  --color-warning: #a67c2e;
+  --color-warning-foreground: #7a5a1f;
+  --color-info: #46617a;
+  --color-info-foreground: #2f4a60;
+
+  /* Шрифты: интерфейс — system-ui (токен «Интерфейсные подписи»), заголовки — Georgia */
+  --font-heading: Georgia, 'Times New Roman', serif;
+
+  /* Радиусы острее дефолта — готический минимализм, тонкие рамки */
+  --radius-sm: 0.125rem;
+  --radius-md: 0.25rem;
+  --radius-lg: 0.375rem;
+  --radius-xl: 0.5rem;
+}

@@ -1,0 +1,38 @@
+# Секреты — никогда не коммитятся
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+build/
+.npm/
+coverage/
+playwright-report/
+test-results/
+
+# Инструменты агента
+graphify-out/
+
+# Редакторы / ОС
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Временные файлы
+*.tmp
+*.log
+
+/.list-vtm-git/

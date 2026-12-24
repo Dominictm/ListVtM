@@ -1,0 +1,85 @@
+{
+  "attribution": "Биографии предоставлены проектом Sanguine (VTM-project-Claude, cities/**/characters/vampires). Справочник Librari/ — V20 и дополнительные источники; статусы сверки — в карточках записей.",
+  "categories": [
+    {
+      "kind": "discipline",
+      "label": "Дисциплины",
+      "count": 32
+    },
+    {
+      "kind": "thaumaturgy-path",
+      "label": "Пути тауматургии",
+      "count": 34
+    },
+    {
+      "kind": "ritual",
+      "label": "Ритуалы",
+      "count": 323
+    },
+    {
+      "kind": "clan",
+      "label": "Кланы",
+      "count": 48
+    },
+    {
+      "kind": "sect",
+      "label": "Секты",
+      "count": 7
+    },
+    {
+      "kind": "title",
+      "label": "Титулы",
+      "count": 100
+    },
+    {
+      "kind": "ghoul",
+      "label": "Гули",
+      "count": 7
+    },
+    {
+      "kind": "revenant",
+      "label": "Ревенанты",
+      "count": 9
+    },
+    {
+      "kind": "sabbat-rite",
+      "label": "Обряды шабаша",
+      "count": 14
+    },
+    {
+      "kind": "merit",
+      "label": "Достоинства",
+      "count": 83
+    },
+    {
+      "kind": "flaw",
+      "label": "Недостатки",
+      "count": 119
+    },
+    {
+      "kind": "background",
+      "label": "Дополнения",
+      "count": 39
+    },
+    {
+      "kind": "combo-discipline",
+      "label": "Комбо-дисциплины",
+      "count": 20
+    },
+    {
+      "kind": "archetype",
+      "label": "Архетипы",
+      "count": 54
+    },
+    {
+      "kind": "specialization",
+      "label": "Специализации",
+      "count": 49
+    },
+    {
+      "kind": "biography",
+      "label": "Биографии",
+      "count": 46
+    }
+  ]
+}

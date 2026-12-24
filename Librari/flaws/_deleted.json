@@ -1,0 +1,70 @@
+[
+  {
+    "storedName": "flaws__cdp_i_testovyy_nedostatok__физические",
+    "kind": "library-json",
+    "dir": "flaws",
+    "slug": "cdp_i_testovyy_nedostatok",
+    "category": "физические",
+    "name": "__CDP_I_Тестовый недостаток",
+    "display": "__CDP_I_Тестовый недостаток",
+    "custom": true,
+    "deletedAt": "2026-10-13T17:37:28.568Z"
+  },
+  {
+    "storedName": "flaws__cdp_i_testovyy_nedostatok__физические",
+    "kind": "library-json",
+    "dir": "flaws",
+    "slug": "cdp_i_testovyy_nedostatok",
+    "category": "физические",
+    "name": "__CDP_I_Тестовый недостаток",
+    "display": "__CDP_I_Тестовый недостаток",
+    "custom": true,
+    "deletedAt": "2026-10-23T10:37:56.581Z",
+    "snapshot": {
+      "slug": "cdp_i_testovyy_nedostatok",
+      "name": "__CDP_I_Тестовый недостаток",
+      "points": 1,
+      "description": "Описание",
+      "category": "физические",
+      "custom": true
+    }
+  },
+  {
+    "storedName": "flaws__cdp_i_testovyy_nedostatok__физические",
+    "kind": "library-json",
+    "dir": "flaws",
+    "slug": "cdp_i_testovyy_nedostatok",
+    "category": "физические",
+    "name": "__CDP_I_Тестовый недостаток",
+    "display": "__CDP_I_Тестовый недостаток",
+    "custom": true,
+    "deletedAt": "2026-11-22T15:11:34.864Z",
+    "snapshot": {
+      "slug": "cdp_i_testovyy_nedostatok",
+      "name": "__CDP_I_Тестовый недостаток",
+      "points": 1,
+      "description": "Описание",
+      "category": "физические",
+      "custom": true
+    }
+  },
+  {
+    "storedName": "flaws__cdp_i_testovyy_nedostatok__физические",
+    "kind": "library-json",
+    "dir": "flaws",
+    "slug": "cdp_i_testovyy_nedostatok",
+    "category": "физические",
+    "name": "__CDP_I_Тестовый недостаток",
+    "display": "__CDP_I_Тестовый недостаток",
+    "custom": true,
+    "deletedAt": "2026-12-17T00:07:17.212Z",
+    "snapshot": {
+      "slug": "cdp_i_testovyy_nedostatok",
+      "name": "__CDP_I_Тестовый недостаток",
+      "points": 1,
+      "description": "Описание",
+      "category": "физические",
+      "custom": true
+    }
+  }
+]

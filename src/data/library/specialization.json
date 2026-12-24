@@ -1,0 +1,737 @@
+[
+  {
+    "id": "specialization-bditelnost-melkie-detali",
+    "category": "specialization",
+    "name": "Бдительность: мелкие детали",
+    "nameEn": "",
+    "description": "Глаз цепляется за мелочи: царапины, пятна, несоответствия.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Бдительность"
+      }
+    ]
+  },
+  {
+    "id": "specialization-bditelnost-podslushivanie",
+    "category": "specialization",
+    "name": "Бдительность: подслушивание",
+    "nameEn": "",
+    "description": "Умение расслышать чужой разговор и вычленить важное.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Бдительность"
+      }
+    ]
+  },
+  {
+    "id": "specialization-bditelnost-shumy",
+    "category": "specialization",
+    "name": "Бдительность: шумы",
+    "nameEn": "",
+    "description": "Чуткий слух: шаги, шорохи и скрипы, которых другие не замечают.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Бдительность"
+      }
+    ]
+  },
+  {
+    "id": "specialization-bditelnost-tolpy",
+    "category": "specialization",
+    "name": "Бдительность: толпы",
+    "nameEn": "",
+    "description": "Чтение толпы: настроение, зачинщики, надвигающаяся давка.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Бдительность"
+      }
+    ]
+  },
+  {
+    "id": "specialization-draka-broski",
+    "category": "specialization",
+    "name": "Драка: броски",
+    "nameEn": "",
+    "description": "Броски и подсечки, перевод противника на землю.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Драка"
+      }
+    ]
+  },
+  {
+    "id": "specialization-draka-gryaznye-priemy",
+    "category": "specialization",
+    "name": "Драка: грязные приёмы",
+    "nameEn": "",
+    "description": "Бой без правил: удары ниже пояса, песок в глаза, подручные предметы.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Драка"
+      }
+    ]
+  },
+  {
+    "id": "specialization-draka-udary",
+    "category": "specialization",
+    "name": "Драка: удары",
+    "nameEn": "",
+    "description": "Поставленные удары руками и ногами, серии и добивание.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Драка"
+      }
+    ]
+  },
+  {
+    "id": "specialization-draka-zahvaty",
+    "category": "specialization",
+    "name": "Драка: захваты",
+    "nameEn": "",
+    "description": "Удержания, заломы и удушающие захваты.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Драка"
+      }
+    ]
+  },
+  {
+    "id": "specialization-elektronika-bezopasnost",
+    "category": "specialization",
+    "name": "Электроника: безопасность",
+    "nameEn": "",
+    "description": "Сигнализации, видеонаблюдение и контроль доступа.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Электроника"
+      }
+    ]
+  },
+  {
+    "id": "specialization-elektronika-kompyutery",
+    "category": "specialization",
+    "name": "Электроника: компьютеры",
+    "nameEn": "",
+    "description": "Железо и софт: сборка, настройка, взлом и защита.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Электроника"
+      }
+    ]
+  },
+  {
+    "id": "specialization-elektronika-telekommunikatsii",
+    "category": "specialization",
+    "name": "Электроника: телекоммуникации",
+    "nameEn": "",
+    "description": "Сети и связь: телефония, радио, прослушка и глушение.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Электроника"
+      }
+    ]
+  },
+  {
+    "id": "specialization-empatiya-emotsii",
+    "category": "specialization",
+    "name": "Эмпатия: эмоции",
+    "nameEn": "",
+    "description": "Распознавание чужих чувств по лицу, голосу и жестам.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Эмпатия"
+      }
+    ]
+  },
+  {
+    "id": "specialization-empatiya-motivy",
+    "category": "specialization",
+    "name": "Эмпатия: мотивы",
+    "nameEn": "",
+    "description": "Понимание скрытых причин чужих поступков.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Эмпатия"
+      }
+    ]
+  },
+  {
+    "id": "specialization-empatiya-zavoevanie-doveriya",
+    "category": "specialization",
+    "name": "Эмпатия: завоевание доверия",
+    "nameEn": "",
+    "description": "Умение расположить к себе и вызвать откровенность.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Эмпатия"
+      }
+    ]
+  },
+  {
+    "id": "specialization-hitrost-iskusnaya-lozh",
+    "category": "specialization",
+    "name": "Хитрость: искусная ложь",
+    "nameEn": "",
+    "description": "Правдоподобное враньё с деталями, в которое верят.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Хитрость"
+      }
+    ]
+  },
+  {
+    "id": "specialization-hitrost-moshennichestvo",
+    "category": "specialization",
+    "name": "Хитрость: мошенничество",
+    "nameEn": "",
+    "description": "Аферы, подлог и выманивание денег и ценностей.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Хитрость"
+      }
+    ]
+  },
+  {
+    "id": "specialization-hitrost-soblaznenie",
+    "category": "specialization",
+    "name": "Хитрость: соблазнение",
+    "nameEn": "",
+    "description": "Обаяние и флирт как способ добиться своего.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Хитрость"
+      }
+    ]
+  },
+  {
+    "id": "specialization-ispolnenie-akterskoe-masterstvo",
+    "category": "specialization",
+    "name": "Исполнение: актёрское мастерство",
+    "nameEn": "",
+    "description": "Перевоплощение на сцене и перед камерой.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Исполнение"
+      }
+    ]
+  },
+  {
+    "id": "specialization-ispolnenie-penie",
+    "category": "specialization",
+    "name": "Исполнение: пение",
+    "nameEn": "",
+    "description": "Поставленный голос и вокальные выступления.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Исполнение"
+      }
+    ]
+  },
+  {
+    "id": "specialization-ispolnenie-tanets",
+    "category": "specialization",
+    "name": "Исполнение: танец",
+    "nameEn": "",
+    "description": "Сценический танец, от классики до уличных стилей.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Исполнение"
+      }
+    ]
+  },
+  {
+    "id": "specialization-obraschenie-s-zhivotnymi-hischnye-ptitsy",
+    "category": "specialization",
+    "name": "Обращение с животными: хищные птицы",
+    "nameEn": "",
+    "description": "Соколиная охота: обучение и работа с ловчими птицами.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Обращение с животными"
+      }
+    ]
+  },
+  {
+    "id": "specialization-obraschenie-s-zhivotnymi-loshadi",
+    "category": "specialization",
+    "name": "Обращение с животными: лошади",
+    "nameEn": "",
+    "description": "Верховая езда, уход за лошадьми и работа с ними.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Обращение с животными"
+      }
+    ]
+  },
+  {
+    "id": "specialization-obraschenie-s-zhivotnymi-sobaki",
+    "category": "specialization",
+    "name": "Обращение с животными: собаки",
+    "nameEn": "",
+    "description": "Дрессировка и понимание собак, от сторожевых до охотничьих.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Обращение с животными"
+      }
+    ]
+  },
+  {
+    "id": "specialization-okkultizm-nodizm",
+    "category": "specialization",
+    "name": "Оккультизм: нодизм",
+    "nameEn": "",
+    "description": "Изучение Книги Нода и легенд о Каине и Первом Городе.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Оккультизм"
+      }
+    ]
+  },
+  {
+    "id": "specialization-okkultizm-ritualy",
+    "category": "specialization",
+    "name": "Оккультизм: ритуалы",
+    "nameEn": "",
+    "description": "Знание обрядов и церемоний, оккультных и вампирских.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Оккультизм"
+      }
+    ]
+  },
+  {
+    "id": "specialization-okkultizm-sorodichi",
+    "category": "specialization",
+    "name": "Оккультизм: Сородичи",
+    "nameEn": "",
+    "description": "Знания о вампирах: кланы, секты, слабости и обычаи.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Оккультизм"
+      }
+    ]
+  },
+  {
+    "id": "specialization-politika-byurokratiya",
+    "category": "specialization",
+    "name": "Политика: бюрократия",
+    "nameEn": "",
+    "description": "Ориентация в чиновничьем аппарате и бумажной волоките.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Политика"
+      }
+    ]
+  },
+  {
+    "id": "specialization-politika-gorodskaya-politika",
+    "category": "specialization",
+    "name": "Политика: городская политика",
+    "nameEn": "",
+    "description": "Интриги городского масштаба: мэрия, council, выборы.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Политика"
+      }
+    ]
+  },
+  {
+    "id": "specialization-politika-kamarilya",
+    "category": "specialization",
+    "name": "Политика: Камарилья",
+    "nameEn": "",
+    "description": "Устройство Камарильи: должности, традиции, дворцовый этикет.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Политика"
+      }
+    ]
+  },
+  {
+    "id": "specialization-remeslo-remont-avtomobiley",
+    "category": "specialization",
+    "name": "Ремесло: ремонт автомобилей",
+    "nameEn": "",
+    "description": "Диагностика и починка машин, от мотора до электрики.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Ремесло"
+      }
+    ]
+  },
+  {
+    "id": "specialization-skrytnost-nezametnost",
+    "category": "specialization",
+    "name": "Скрытность: незаметность",
+    "nameEn": "",
+    "description": "Умение не привлекать взглядов, сливаться с фоном.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Скрытность"
+      }
+    ]
+  },
+  {
+    "id": "specialization-skrytnost-slezhka",
+    "category": "specialization",
+    "name": "Скрытность: слежка",
+    "nameEn": "",
+    "description": "Незаметное преследование цели пешком и на машине.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Скрытность"
+      }
+    ]
+  },
+  {
+    "id": "specialization-skrytnost-tolpy",
+    "category": "specialization",
+    "name": "Скрытность: толпы",
+    "nameEn": "",
+    "description": "Растворение в толпе, уход от наблюдения в людных местах.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Скрытность"
+      }
+    ]
+  },
+  {
+    "id": "specialization-strelba-droboviki",
+    "category": "specialization",
+    "name": "Стрельба: дробовики",
+    "nameEn": "",
+    "description": "Работа с дробовиком в тесноте: подъезды, коридоры, двери.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Стрельба"
+      }
+    ]
+  },
+  {
+    "id": "specialization-strelba-pistolety",
+    "category": "specialization",
+    "name": "Стрельба: пистолеты",
+    "nameEn": "",
+    "description": "Скоростная стрельба из пистолета на короткой дистанции.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Стрельба"
+      }
+    ]
+  },
+  {
+    "id": "specialization-strelba-revolvery",
+    "category": "specialization",
+    "name": "Стрельба: револьверы",
+    "nameEn": "",
+    "description": "Меткая стрельба из револьверов, включая ковбойские приёмы.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Стрельба"
+      }
+    ]
+  },
+  {
+    "id": "specialization-strelba-snayperskoe-delo",
+    "category": "specialization",
+    "name": "Стрельба: снайперское дело",
+    "nameEn": "",
+    "description": "Точные выстрелы на дальних дистанциях из винтовки.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Стрельба"
+      }
+    ]
+  },
+  {
+    "id": "specialization-vozhdenie-gonki",
+    "category": "specialization",
+    "name": "Вождение: гонки",
+    "nameEn": "",
+    "description": "Спортивное вождение: траектории, обгоны, предел машины.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Вождение"
+      }
+    ]
+  },
+  {
+    "id": "specialization-vozhdenie-mototsikly",
+    "category": "specialization",
+    "name": "Вождение: мотоциклы",
+    "nameEn": "",
+    "description": "Уверенное управление мотоциклом на скорости и в потоке.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Вождение"
+      }
+    ]
+  },
+  {
+    "id": "specialization-vozhdenie-uhod-ot-pogon",
+    "category": "specialization",
+    "name": "Вождение: уход от погонь",
+    "nameEn": "",
+    "description": "Отрыв от преследования в городе и на трассе.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Вождение"
+      }
+    ]
+  },
+  {
+    "id": "specialization-vozhdenie-vnedorozhniki",
+    "category": "specialization",
+    "name": "Вождение: внедорожники",
+    "nameEn": "",
+    "description": "Езда по бездорожью: грязь, броды, крутые склоны.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Вождение"
+      }
+    ]
+  },
+  {
+    "id": "specialization-zakony-kontrakty",
+    "category": "specialization",
+    "name": "Законы: контракты",
+    "nameEn": "",
+    "description": "Составление и разбор договоров, поиск лазеек в тексте.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Законы"
+      }
+    ]
+  },
+  {
+    "id": "specialization-zakony-sudebnye-protsedury",
+    "category": "specialization",
+    "name": "Законы: судебные процедуры",
+    "nameEn": "",
+    "description": "Знание судебного порядка: заседания, апелляции, сроки.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Законы"
+      }
+    ]
+  },
+  {
+    "id": "specialization-zakony-ugolovnye-dela",
+    "category": "specialization",
+    "name": "Законы: уголовные дела",
+    "nameEn": "",
+    "description": "Уголовное право и процесс: защита, следствие, суд.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Законы"
+      }
+    ]
+  },
+  {
+    "id": "specialization-zapugivanie-fizicheskoe-prinuzhdenie",
+    "category": "specialization",
+    "name": "Запугивание: физическое принуждение",
+    "nameEn": "",
+    "description": "Демонстрация силы и прямое телесное давление.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Запугивание"
+      }
+    ]
+  },
+  {
+    "id": "specialization-zapugivanie-shantazh",
+    "category": "specialization",
+    "name": "Запугивание: шантаж",
+    "nameEn": "",
+    "description": "Угрозы разоблачением и использование компромата.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Запугивание"
+      }
+    ]
+  },
+  {
+    "id": "specialization-zapugivanie-travlya",
+    "category": "specialization",
+    "name": "Запугивание: травля",
+    "nameEn": "",
+    "description": "Систематическое преследование и психологическое изматывание жертвы.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Запугивание"
+      }
+    ]
+  },
+  {
+    "id": "specialization-zapugivanie-zavualirovannye-ugrozy",
+    "category": "specialization",
+    "name": "Запугивание: завуалированные угрозы",
+    "nameEn": "",
+    "description": "Намёки и недосказанности, заставляющие жертву додумать худшее.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Запугивание"
+      }
+    ]
+  },
+  {
+    "id": "specialization-zapugivanie-zloupotreblenie-vlastyu",
+    "category": "specialization",
+    "name": "Запугивание: злоупотребление властью",
+    "nameEn": "",
+    "description": "Давление должностью, связями и административным ресурсом.",
+    "source": "",
+    "status": "Требует проверки",
+    "meta": [
+      {
+        "label": "Способность",
+        "value": "Запугивание"
+      }
+    ]
+  }
+]
